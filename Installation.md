@@ -1,9 +1,9 @@
-### Oracle JDK
+### Install the Oracle JDK
 
-Make sure you are using the Oracle JDK version 9 or 10. OpenJDK will **not** work! To install the Oracle JDK on Kali follow the instructions below.
+**OpenJDK will not work!** Make sure you are using the Oracle JDK version 9 or 10. To install the Oracle JDK on Linux follow the instructions below.
 
-* Download the Java JDK (.tar.gz) from http://www.oracle.com/technetwork/java/javase/downloads/index.html
-* Execute the commands below (with your version of Java) in the folder you downloaded the Java JDK to.
+* Download the Oracle JDK (.tar.gz) from http://www.oracle.com/technetwork/java/javase/downloads/index.html
+* Execute the commands below (with your version of Java) in the folder you downloaded the Oracle JDK to.
 
 ```
 tar -xzvf jdk-10.0.1_linux-x64_bin.tar.gz
@@ -17,11 +17,11 @@ cp /opt/jdk-10.0.1/bin/* /opt/BurpSuitePro/jre/bin
 
 Now verify that it's working by executing `java --verison`.
 
-### Burp Suite Settings
+### Verify Burp Suite settings
 
-* Set Extender -> Options -> Python Environment -> Jython jar file to;
+* Set *Extender* -> *Options* -> *Python Environment* -> *Jython Path* to;
     * ./graphwave/jython/jython-standalone-2.7.0.jar
-* Set Extender -> Options -> Python Environment -> Python module folder to;
+* Set *Extender* -> *Options* -> *Python Environment* -> *Python Module Folder* to;
     * The Python3 modules folder. This can be found by executing:
     * `python3 -c "import json; print(json.__file__.replace('/json/__init__.py',''))"`
 
