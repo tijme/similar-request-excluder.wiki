@@ -4,6 +4,8 @@ There are two ways to install Similar Request Excluder.
 
 ### Install using the BAppStore
 
+Installing Similar Request Excluder using the BAppStore is recommended.
+
 <table border="0">
     <tr>
         <td width="300">
@@ -33,4 +35,6 @@ There are two ways to install Similar Request Excluder.
 
 ### Install using the JAR artifact
 
-ToDo
+Download the [latest JAR artifact](https://github.com/tijme/similar-request-excluder/raw/master/out/similar-request-excluder.jar) from the GitHub repository. Navigate to <code>Extender</code> > <code>Extensions</code> and click <code>Add</code>. A popup will appear which enables you to add a Java JAR artifact. Select the JAR artifact that you just downloaded and click <code>next</code> and afterwards <code>close</code>.
+
+A few seconds later a new tab in Burp Suite will appear. It's the fresh install of Similar Request Excluder!
