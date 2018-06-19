@@ -6,7 +6,7 @@ There are two ways to install Similar Request Excluder.
 
 <table border="0">
     <tr>
-        <td>
+        <td width="300">
             Similar Request Excluder can be found in the BAppStore apps list.<br><br>Navigate to <code>Extender</code> > <code>BAppStore</code> to view the list.
         </td>
         <td>
@@ -14,7 +14,7 @@ There are two ways to install Similar Request Excluder.
         </td>
     </tr>
     <tr>
-        <td>
+        <td width="300">
             In the right pane of the BAppStore you can view the extension release details.<br><br>Click the <code>Install</code> button to start the installation.
         </td>
         <td>
@@ -22,7 +22,7 @@ There are two ways to install Similar Request Excluder.
         </td>
     </tr>
     <tr>
-        <td>
+        <td width="300">
             A few seconds later a new tab in Burp Suite will appear. It's the fresh install of Similar Request Excluder!
         </td>
         <td>
