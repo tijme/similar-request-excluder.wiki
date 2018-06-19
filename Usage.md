@@ -1,5 +1,1 @@
-* Make sure GraphWave is enabled by ticking the *'Status'* checkbox in the GraphWave tab.
-* Adjust the settings to your needs (default should be sufficient).
-* Spider a complete host or a specific branch of a host.
-* When done, mark similar requests as 'out-of-scope' in the GraphWave tab.
-* Now start an active scan and make sure to check 'remove out-of-scope items'.
+Since release v1.1.0 the extension works automagically. As soon as you start browsing the web using the Burp Suite proxy or if you launch the spider on a host it will automatically move similar requests to the 'out-of-scope' list in the Burp Suite target tab.
